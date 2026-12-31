@@ -1,2 +1,2 @@
 # ngthvan
-đẹp trai nhà giàu
+nghèo
